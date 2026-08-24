@@ -10,6 +10,9 @@ obj = PerovskiteTandemSolarCell()
 
 json_schema = metainfo_to_json_schema(
     m_def=obj.m_def,
+    add_unit_value=True,
+    add_section_subtypes=True,
+    add_property_subtypes=True,
 )
 
 # print(json.dumps(json_schema, indent=2))
