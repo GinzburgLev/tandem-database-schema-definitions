@@ -1,0 +1,10 @@
+[project]
+name = "tandem-database-schema-definitions"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.11.3"
+dependencies = [
+    "nomad-lab[infrastructure]>=1.4.0",
+    "perovskite-solar-cell-database>=1.2.14",
+]
