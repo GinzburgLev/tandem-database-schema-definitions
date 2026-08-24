@@ -24,5 +24,5 @@ json_schema_with_units = metainfo_to_json_schema(
 with open('perovskite_tandem_solar_cell_generated_schema.json', 'w') as f:
     json.dump(json_schema, f, indent=2)
 
-with open('perovskite_tandem_solar_cell_generated_schema_with_units.json', 'w') as f:
+with open('perovskite_tandem_solar_cell_generated_schema_values_with_units_as_sections.json', 'w') as f:
     json.dump(json_schema_with_units, f, indent=2)
